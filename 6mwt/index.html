@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>6 Minute Walk Test | Physiotherapy</title>
+<style>
+
+:root{color-scheme:light;--navy:#18364c;--ink:#203646;--muted:#617781;--teal:#087e81;--accent:#dceeed;--line:#dce6e8;--bg:#f4f7f8;--white:#fff;--good:#116b54;--goodbg:#e7f5ed;--fair:#895411;--fairbg:#fff3dc;--poor:#a13b47;--poorbg:#fdecef;--radius:14px;--shadow:0 4px 18px rgba(28,56,69,.055)}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-size:15px;line-height:1.48}
+button,input,select{font:inherit} button{cursor:pointer} button:disabled{cursor:not-allowed}
+a{color:inherit} [hidden]{display:none!important}
+.top{background:var(--navy);color:white;padding:20px 24px 22px}
+.top-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:15px;min-width:0}
+.mark{width:45px;height:45px;display:grid;place-items:center;background:#345268;border:1px solid #557180;border-radius:12px;flex:none}
+.mark:before{content:"+";font-weight:400;font-size:34px;line-height:1;color:#c8f0ec}
+h1{font-size:clamp(21px,3vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.15;margin:0}
+.top p{margin:5px 0 0;font-size:13px;color:#d4e5eb}
+.protocol{white-space:nowrap;font-size:12px;color:#d4e5eb;border:1px solid #557180;border-radius:8px;padding:7px 10px;text-align:center}
+main{margin:0 auto;max-width:1200px;padding:26px 24px 36px}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,1fr);gap:22px;align-items:start}
+.assessment{min-width:0}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 16px}
+h2{margin:0;color:var(--navy);font-size:20px;letter-spacing:-.02em}
+.section-head p{color:var(--muted);font-size:13px;margin:4px 0 0}
+.clear{padding:8px 13px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--navy);font-weight:650;font-size:13px;white-space:nowrap}
+.clear:hover{border-color:#91aab0;background:#f8fbfb}
+.cards{display:grid;gap:12px}
+.card{min-width:0;margin:0;border:1px solid var(--line);background:white;border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+fieldset{min-width:0}
+.card-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+h3,.card-title legend{font-size:15px;margin:0;font-weight:700;letter-spacing:-.012em;color:var(--navy)}
+.point{font-size:12px;white-space:nowrap;padding:3px 8px;border-radius:6px;background:#eff4f5;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.point.filled{background:var(--accent);color:#09666a}
+.sub-label{display:block;color:var(--muted);font-size:12px;font-weight:650;margin-bottom:7px}
+.choices{display:flex;gap:7px;flex-wrap:wrap}
+.choice{flex:1;position:relative;min-width:0}
+.choice input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.choice span{display:flex;align-items:center;justify-content:center;min-height:44px;height:100%;padding:8px 7px;text-align:center;border:1px solid #c9d8dc;border-radius:8px;color:var(--ink);font-weight:650;font-size:13px;background:white;transition:background .15s,border-color .15s}
+.choice input:checked+span{background:#e4f2f1;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);color:#08696d}
+.choice input:focus-visible+span,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #63c2c0;outline-offset:3px}
+.choice span:hover{border-color:#7aa6a9;background:#f2f7f7}
+.behaviour{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.field-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.input-wrap{position:relative;flex:1;min-width:132px}
+.input-wrap input{width:100%;padding:10px 42px 10px 13px;height:45px}
+input[type=number],select{border:1px solid #c9d8dc;background:white;border-radius:8px;color:var(--ink);outline:none}
+input[type=number]:invalid:not(:placeholder-shown){border-color:var(--poor)}
+.unit{position:absolute;right:12px;top:12px;color:var(--muted);pointer-events:none;font-size:13px}
+.hint{font-size:12px;color:var(--muted);margin:8px 0 0}
+.error{font-size:12px;color:var(--poor);font-weight:600;margin:6px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stability-item{min-width:0}
+.stability-item+.stability-item{border-left:1px solid var(--line);padding-left:14px}
+.small-head{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:13px;font-weight:700;margin:0 0 3px}
+.detail{font-size:12px;color:var(--muted);margin-bottom:9px;line-height:1.3}
+select{width:100%;min-height:45px;padding:10px 35px 10px 12px;text-overflow:ellipsis;cursor:pointer}
+select:invalid{color:var(--muted)}
+.result{position:sticky;top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;min-width:0}
+.result-main{padding:20px 20px 17px;border-bottom:1px solid var(--line)}
+.result-main h2{font-size:17px}
+.progress-text{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;font-weight:600;margin-top:12px}
+.progress-bar{height:6px;background:#e6edee;border-radius:6px;overflow:hidden;margin-top:7px}
+.progress-bar>div{height:100%;width:0;background:var(--teal);transition:width .2s}
+.score{display:flex;justify-content:center;align-items:baseline;margin:19px 0 6px;gap:5px;color:var(--navy);font-variant-numeric:tabular-nums}
+.score strong{font-size:clamp(48px,6vw,58px);letter-spacing:-.06em;line-height:1.1}
+.score span{font-size:20px;font-weight:550;color:var(--muted)}
+.status{text-align:center;font-size:13px;font-weight:600;color:var(--muted);min-height:20px}
+.pathway{margin-top:16px;border-radius:10px;background:#f0f4f5;border:1px solid #e1e9ea;padding:13px 15px;color:var(--muted)}
+.pathway.good{background:var(--goodbg);border-color:#cce8d8;color:var(--good)}
+.pathway.fair{background:var(--fairbg);border-color:#f5e3c0;color:var(--fair)}
+.pathway.poor{background:var(--poorbg);border-color:#f3d3d9;color:var(--poor)}
+.path-label{font-size:11px;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+.path-main{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-top:3px}
+.path-main strong{font-size:19px;color:inherit}.sessions{font-weight:700;font-size:14px}
+.breakdown{padding:16px 20px 10px}
+.breakdown h3{margin-bottom:7px}
+.line-item{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid #edf1f2;padding:7px 0;font-size:13px}
+.line-item:last-child{border-bottom:0}
+.value{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-weight:600}
+.value.done{color:var(--ink);font-weight:700}
+.actions{display:flex;gap:8px;padding:7px 20px 0}
+.btn{min-height:42px;flex:1;border:1px solid var(--teal);border-radius:8px;background:var(--teal);color:white;font-size:13px;font-weight:700;text-align:center;padding:8px 10px}
+.btn.secondary{border-color:#b8c9cd;background:white;color:var(--navy)}
+.btn:not(:disabled):hover{filter:brightness(.95)}
+.btn:disabled{opacity:.43}
+.notice{margin:8px 20px 16px;font-size:12px;color:var(--muted);min-height:18px}
+.floor-note{font-size:12px;color:var(--muted);margin:8px 0 0;text-align:center}
+.footer{max-width:1200px;margin:18px 0 0;color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.footer details{max-width:750px}.footer summary{cursor:pointer;font-weight:650;color:var(--navy)}.footer p{margin:6px 0}
+.clip-box{margin:0 20px 15px;padding:8px 0}.clip-box textarea{display:block;width:100%;border:1px solid var(--line);padding:9px;border-radius:8px;min-height:180px;resize:vertical;font:12px/1.4 monospace;color:var(--ink)}
+.no-js{padding:12px 24px;background:#fdecef;color:var(--poor);font-weight:700}
+.printout{display:none}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:18px}.result{position:static}.top{padding:18px 17px}main{padding:20px 16px 28px}.top-inner{gap:10px}.protocol{display:none}.result-main{padding-top:18px}}
+@media(max-width:490px){.top p{font-size:12px}.mark{width:40px;height:40px}.brand{gap:10px}.card{padding:14px 13px}.choice span{font-size:12px;padding:8px 4px}.split{grid-template-columns:1fr;gap:12px}.stability-item+.stability-item{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:12px}.section-head p{max-width:230px}.clear{padding:7px 9px}.card-title{gap:7px}.field-row{gap:7px}.choices{gap:5px}}
+@media print{body{background:white;color:#000;font-family:Arial,sans-serif}.top,main,.no-js{display:none!important}.printout{display:block!important;margin:22mm 18mm}.printout h1{font-size:22px;color:black;margin-bottom:8px}.printout .print-meta{font-size:12px;color:#333;margin:0 0 19px}.printout pre{font-family:Arial,sans-serif;white-space:pre-wrap;font-size:14px;line-height:1.65}.printout .print-note{font-size:11px;color:#333;border-top:1px solid #aaa;padding-top:12px}}
+
+.timer-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:17px 18px;box-shadow:var(--shadow)}
+.timer-clock{font-size:48px;font-weight:750;letter-spacing:-.05em;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.1;text-align:center;margin:7px 0 2px}
+.timer-status{text-align:center;color:var(--muted);font-weight:650;font-size:12px}
+.timer-buttons{display:flex;gap:8px;margin-top:14px}
+.timer-buttons button{flex:1}
+.danger{color:#a13b47;border-color:#e6a5ac;background:#fff}
+.danger:disabled{opacity:.45}
+.timer-bar{margin:12px auto 0;max-width:320px}
+.timer-count{display:flex;align-items:center;justify-content:center;gap:12px;background:#f4f8f8;border:1px solid var(--line);padding:11px 12px;border-radius:10px;margin:10px 0}
+.timer-count button{width:40px;height:42px;flex:none;padding:5px;font-size:19px}
+.timer-count input{width:80px;text-align:center;font-weight:700;padding:10px 3px;height:42px}
+.timer-count .count-label{flex:1;color:var(--navy);font-size:13px;font-weight:650}
+.rest-info{margin-top:10px;font-size:12px;color:var(--muted)}
+.section-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{min-width:0}.field label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin:0 0 5px}
+.field input,.field select{width:100%;min-height:43px;padding:9px 10px}
+.field input[type=text]{border:1px solid #c9d8dc;background:white;border-radius:8px;color:var(--ink)}
+.field.full{grid-column:1/-1}
+.warning{margin:8px 0 0;padding:8px 11px;border-radius:8px;background:#fff3dc;color:#895411;font-size:12px;font-weight:650}
+.calc-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;padding:8px 0;border-bottom:1px solid #edf1f2}
+.calc-row:last-child{border-bottom:0}
+.calc-row strong{font-variant-numeric:tabular-nums;text-align:right}
+.vitals{width:100%;border-collapse:collapse;font-size:13px}
+.vitals th{font-size:12px;color:var(--muted);text-align:left;font-weight:650;padding:5px 5px 8px;line-height:1.2}
+.vitals th:first-child,.vitals td:first-child{width:39%;padding-left:0}.vitals td{padding:5px;vertical-align:middle}.vitals td:last-child{padding-right:0}
+.vitals input{width:100%;min-height:39px;padding:8px 6px}
+.vitals .bp{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.result .score strong{font-size:clamp(42px,6vw,58px)}
+.result .score span{font-size:18px}
+.highlight{background:#e4f2f1;color:#08696d;border:1px solid #c4e2df;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:700;margin-top:13px}
+.highlight.early{background:#fff3dc;color:#895411;border-color:#f5e3c0}
+.highlight.pending{background:#f0f4f5;color:var(--muted);border-color:#e1e9ea}
+.protocol-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+@media(max-width:480px){.timer-card{padding:14px 12px}.section-fields{gap:9px}.vitals{font-size:12px}.vitals input{padding:6px 4px}.timer-buttons{flex-wrap:wrap}.timer-buttons .btn{min-width:110px}.timer-clock{font-size:44px}}
+</style>
+</head>
+<body>
+<noscript><div class="no-js">JavaScript is required to use the calculator and timer.</div></noscript>
+<header class="top"><div class="top-inner"><div class="brand"><div class="mark" aria-hidden="true"></div><div><h1>6 Minute Walk Test</h1><p>Physiotherapy outcome measure · Functional walking endurance</p></div></div><div class="protocol">6MWT · 6 minutes</div></div></header>
+<main>
+<div class="layout">
+<section class="assessment" aria-labelledby="assessment-title">
+<div class="section-head"><div><h2 id="assessment-title">Walk test assessment</h2><p>Record a supervised test or enter an already completed assessment.</p></div><button type="button" class="clear" id="reset">Reset</button></div>
+<form id="test-form" class="cards" autocomplete="off" novalidate>
+<section class="card" aria-labelledby="course-title">
+<div class="card-title"><h3 id="course-title">Course and test conditions</h3></div>
+<div class="section-fields">
+<div class="field"><label for="length">One-way course length (m)</label><input id="length" type="number" min="0.1" step="any" inputmode="decimal" value="30"></div>
+<div class="field"><label for="aid">Walking aid</label><select id="aid"><option value="">Not recorded</option><option>None</option><option>Walking stick / cane</option><option>Crutches</option><option>Walking frame / rollator</option><option>Other</option></select></div>
+<div class="field"><label for="oxygen">Supplemental oxygen</label><select id="oxygen"><option value="">Not recorded</option><option>Room air</option><option>Supplemental oxygen</option></select></div>
+<div class="field"><label for="flow">Oxygen flow / setting (optional)</label><input type="text" id="flow" maxlength="60" placeholder="e.g. 2 L/min, continuous"></div>
+</div>
+<p class="hint">Confirm the actual course length; a flat, straight course of at least 30 m is recommended for standard respiratory 6MWT testing.</p>
+<p class="warning" id="short-course" hidden>Short course: document the course length and keep conditions consistent on repeat testing.</p>
+</section>
+<section class="timer-card" aria-labelledby="timer-title">
+<div class="card-title"><h3 id="timer-title">Test timer <span style="font-weight:400;color:var(--muted);font-size:12px">(optional)</span></h3><span class="point" id="timer-state">Ready</span></div>
+<div class="timer-clock" id="clock" role="timer" aria-label="Time remaining">06:00</div><div class="timer-status" id="clock-status">Visual countdown · independent stopwatch recommended</div>
+<div class="progress-bar timer-bar" aria-hidden="true"><div id="timer-fill"></div></div>
+<div class="timer-buttons"><button id="start" class="btn" type="button">Start 6-min timer</button><button id="rest" class="btn secondary" type="button" disabled>Mark rest</button><button id="stop" class="btn danger" type="button" disabled>End early</button></div>
+<p class="rest-info" id="rest-info">Rest periods count toward the six minutes — the timer never pauses.</p>
+</section>
+<section class="card" aria-labelledby="distance-title">
+<div class="card-title"><h3 id="distance-title">Distance walked</h3></div>
+<div class="timer-count"><label for="count" class="count-label">Completed one-way lengths</label><button class="btn secondary" id="minus" type="button" aria-label="Subtract one completed length">−</button><input type="number" min="0" step="1" inputmode="numeric" id="count" placeholder="0" aria-label="Completed one-way lengths"><button class="btn" id="plus" type="button" aria-label="Add one completed length">+</button></div>
+<div class="section-fields"><div class="field"><label for="partial">Final partial length (m)</label><input id="partial" type="number" min="0" step="any" inputmode="decimal" placeholder="Enter 0 if none"></div><div class="field"><label for="completion">Test outcome</label><select id="completion"><option value="">Select outcome</option><option value="complete">Completed 6 minutes</option><option value="early">Terminated early</option></select></div>
+<div class="field" id="elapsed-field" hidden><label for="elapsed">Time elapsed (seconds)</label><input id="elapsed" type="number" min="1" max="359" step="1" inputmode="numeric" placeholder="1–359"></div>
+<div class="field full" id="reason-field" hidden><label for="reason">Reason for early termination</label><input id="reason" type="text" maxlength="180" placeholder="Clinical reason only — no identifiers"></div>
+<div class="field"><label for="rests">Number of rest stops (optional)</label><input id="rests" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 0"></div>
+<div class="field"><label for="rest-time">Total rest time (seconds, optional)</label><input id="rest-time" type="number" min="0" max="360" step="1" inputmode="numeric" placeholder="e.g. 0"></div></div>
+<p class="hint">Each arrival at the opposite course marker counts as one length; an out-and-back counts as two. Enter the remaining distance separately.</p><p class="error" id="distance-error" hidden></p>
+</section>
+<section class="card" aria-labelledby="vitals-title">
+<div class="card-title"><h3 id="vitals-title">Physiological measures <span style="font-weight:400;color:var(--muted);font-size:12px">(optional)</span></h3></div>
+<table class="vitals"><thead><tr><th scope="col">Measure</th><th scope="col">Before</th><th scope="col">End of test</th></tr></thead><tbody>
+<tr><td>Heart rate (bpm)</td><td><input type="number" min="1" step="1" id="hr-pre" aria-label="Baseline heart rate" inputmode="numeric"></td><td><input type="number" min="1" step="1" id="hr-post" aria-label="End-test heart rate" inputmode="numeric"></td></tr>
+<tr><td>SpO₂ (%)</td><td><input type="number" min="0" max="100" step="1" id="spo-pre" aria-label="Baseline oxygen saturation" inputmode="numeric"></td><td><input type="number" min="0" max="100" step="1" id="spo-post" aria-label="End-test oxygen saturation" inputmode="numeric"></td></tr>
+<tr><td>Blood pressure<br><span class="hint">mmHg · systolic / diastolic</span></td><td><div class="bp"><input type="number" min="1" step="1" id="sys-pre" aria-label="Baseline systolic blood pressure" placeholder="SBP"><input type="number" min="1" step="1" id="dia-pre" aria-label="Baseline diastolic blood pressure" placeholder="DBP"></div></td><td><div class="bp"><input type="number" min="1" step="1" id="sys-post" aria-label="End-test systolic blood pressure" placeholder="SBP"><input type="number" min="1" step="1" id="dia-post" aria-label="End-test diastolic blood pressure" placeholder="DBP"></div></td></tr>
+<tr><td>Borg dyspnoea (0–10)</td><td><input type="number" min="0" max="10" step="0.5" id="dysp-pre" aria-label="Baseline Borg dyspnoea" inputmode="decimal"></td><td><input type="number" min="0" max="10" step="0.5" id="dysp-post" aria-label="End-test Borg dyspnoea" inputmode="decimal"></td></tr>
+<tr><td>Borg leg fatigue (0–10)</td><td><input type="number" min="0" max="10" step="0.5" id="fatigue-pre" aria-label="Baseline Borg leg fatigue" inputmode="decimal"></td><td><input type="number" min="0" max="10" step="0.5" id="fatigue-post" aria-label="End-test Borg leg fatigue" inputmode="decimal"></td></tr>
+</tbody></table>
+<div class="section-fields" style="margin-top:10px"><div class="field"><label for="nadir">Lowest SpO₂ during test (%)</label><input id="nadir" type="number" min="0" max="100" step="1" inputmode="numeric"></div></div>
+<p class="hint">Record readings obtained using approved equipment. This calculator does not monitor vital signs or determine whether testing is safe.</p>
+<p class="error" id="vitals-error" hidden></p>
+</section>
+<section class="card" aria-labelledby="reference-title">
+<div class="card-title"><h3 id="reference-title">Predicted distance <span style="font-weight:400;color:var(--muted);font-size:12px">(optional)</span></h3></div>
+<div class="section-fields"><div class="field"><label for="predicted">Reference-predicted distance (m)</label><input type="number" min="0.1" step="any" id="predicted" inputmode="decimal" placeholder="Enter predicted value"></div><div class="field"><label for="reference">Reference equation / source</label><input type="text" id="reference" maxlength="100" placeholder="e.g. approved local reference"></div></div>
+<p class="hint">Use a validated reference for the relevant population. No default prediction equation is assumed.</p><p class="error" id="reference-error" hidden></p>
+</section>
+</form>
+</section>
+<aside class="result" aria-labelledby="result-title">
+<div class="result-main">
+<h2 id="result-title">Walk test result</h2>
+<div aria-live="polite" aria-atomic="true"><div class="score"><strong id="total">—</strong><span>m</span></div><div class="status" id="distance-label">Enter test distance</div><div id="result-status" class="highlight pending">Awaiting test outcome</div></div>
+</div>
+<section class="breakdown" aria-label="Calculated outcomes">
+<h3>Test summary</h3>
+<div class="calc-row"><span>Course distance</span><strong id="course-result">—</strong></div>
+<div class="calc-row"><span>Completed lengths distance</span><strong id="lengths-result">—</strong></div>
+<div class="calc-row"><span>Partial distance</span><strong id="partial-result">—</strong></div>
+<div class="calc-row"><span>Test duration</span><strong id="time-result">—</strong></div>
+<div class="calc-row"><span>Mean speed <span class="hint">(incl. rests)</span></span><strong id="speed-result">—</strong></div>
+<div class="calc-row"><span>Rest stops / time</span><strong id="rest-result">—</strong></div>
+<div class="calc-row"><span>% predicted (if supplied)</span><strong id="predicted-result">—</strong></div>
+<p class="protocol-note" id="result-note">Distance is rounded to the nearest metre; speed uses the unrounded recorded distance. Results are not extrapolated if stopped early.</p>
+</section>
+<div class="actions"><button class="btn" type="button" id="copy" disabled>Copy result</button><button class="btn secondary" type="button" id="print" disabled>Print result</button></div>
+<p class="notice" id="message" role="status">Enter valid distance and test outcome to enable copy and print.</p>
+<div id="clip-box" class="clip-box" hidden><label for="clip-text" class="sub-label">Copy the selected text manually</label><textarea readonly id="clip-text"></textarea></div>
+</aside>
+</div>
+<footer class="footer"><span>6MWT calculator v1.0 · No patient identifiers or stored assessments.</span>
+<details><summary>Protocol and references</summary><p>Conduct under your approved clinical protocol, with appropriate screening, supervision, physiological monitoring, standardized encouragement and stopping procedures. This application is only a documentation aid; its visual browser timer is not a safety monitor or a replacement for an independently verified stopwatch. For repeat assessments, maintain consistent course length, walking aid, oxygen and testing conditions.</p><p>Holland AE et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44:1428–1446. <a href="https://doi.org/10.1183/09031936.00150314" target="_blank" rel="noopener noreferrer">doi:10.1183/09031936.00150314</a>. The standard is specifically for chronic respiratory disease; apply your population-specific and departmental procedure.</p></details>
+</footer>
+</main>
+<section class="printout" aria-hidden="true"><h1>6 Minute Walk Test</h1><p class="print-meta">Physiotherapy outcome measure · Clinical documentation</p><pre id="print-text">No completed result.</pre><p class="print-note">Use the approved clinical protocol and appropriate supervision. No extrapolation of an early-terminated test.</p></section>
+<script id="scoring-engine">
+"use strict";
+const numberValue=v=>typeof v==="number"&&Number.isFinite(v)?v:typeof v==="string"&&v.trim()!==""&&Number.isFinite(Number(v))?Number(v):null;
+const nonneg=v=>v!==null&&v>=0;
+const integer=v=>v!==null&&Number.isSafeInteger(v)&&v>=0;
+const clockFormat=s=>{s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");};
+function calculateWalk(input){
+ const length=numberValue(input.length),count=numberValue(input.count),partial=numberValue(input.partial);
+ const elapsed=numberValue(input.elapsed),rests=numberValue(input.rests),restTime=numberValue(input.restTime);
+ const predicted=numberValue(input.predicted);
+ const correctLength=length!==null&&length>=0.1,correctCount=integer(count),correctPartial=nonneg(partial)&&correctLength&&partial<length;
+ const rawDistance=correctLength&&correctCount&&correctPartial?length*count+partial:null;
+ const distance=rawDistance!==null&&Number.isFinite(rawDistance)&&rawDistance<=Number.MAX_SAFE_INTEGER?rawDistance:null;
+ const duration=input.completion==="complete"?360:input.completion==="early"&&integer(elapsed)&&elapsed>=1&&elapsed<360?elapsed:null;
+ const early=input.completion==="early",needsReason=early&&!String(input.reason??"").trim();
+ const restError=(input.rests!==""&&input.rests!==undefined&&!integer(rests))||(input.restTime!==""&&input.restTime!==undefined&&(!integer(restTime)||restTime>(duration??360)))||(rests===0&&restTime!==null&&restTime>0);
+ const predictionEntered=String(input.predicted??"").trim()!==""||String(input.reference??"").trim()!=="";
+ const predictionError=predictionEntered&&(!(predicted>=0.1)||!String(input.reference??"").trim());
+ const valid=distance!==null&&duration!==null&&!needsReason&&!restError&&!predictionError;
+ return {length,count,partial,correctLength,correctCount,correctPartial,distance,roundedDistance:distance===null?null:Math.round(distance),duration,early,needsReason,restError,predictionError,rests,restTime,valid,mean:distance!==null&&duration!==null?distance/duration:null,percent:distance!==null&&duration===360&&!predictionError&&predicted>=0.1?distance/predicted*100:null};
+}
+</script>
+<script id="interface">
+"use strict";
+const $=id=>document.getElementById(id),form=$("test-form");
+const vitalIds=["hr-pre","hr-post","spo-pre","spo-post","sys-pre","sys-post","dia-pre","dia-post","dysp-pre","dysp-post","fatigue-pre","fatigue-post","nadir"];
+let timerState="ready",timerStart=0,timerInterval=null,elapsedNow=0,restStarted=null,restSeconds=0,restCount=0,lastResult="";
+const read=()=>({length:$("length").value,count:$("count").value,partial:$("partial").value,completion:$("completion").value,elapsed:$("elapsed").value,reason:$("reason").value,rests:$("rests").value,restTime:$("rest-time").value,predicted:$("predicted").value,reference:$("reference").value});
+const fmt=n=>n===null?"—":Number.isInteger(n)?String(n):String(Number(n.toFixed(3)));
+const setText=(id,text)=>$(id).textContent=text;
+const error=(id,text)=>{$(id).textContent=text;$(id).hidden=!text;};
+function vitalsOk(){
+ for(const id of vitalIds){const el=$(id);if(el.validity.badInput||el.value!==""&&!el.validity.valid)return false;}
+ return true;
+}
+const val=id=>$(id).value.trim();
+const pair=(a,b)=>val(a)||val(b)?(val(a)||"—")+"/"+(val(b)||"—"):"—";
+function summary(input,r){
+ const lines=["6 Minute Walk Test (6MWT)","", "Outcome: "+(r.early?"Terminated early":"Completed 6 minutes"),"Course length (one-way): "+fmt(r.length)+" m", "Completed one-way lengths: "+r.count, "Final partial distance: "+fmt(r.partial)+" m", (r.early?"Distance at early termination":"Six-minute walk distance (6MWD)")+": "+r.roundedDistance+" m", "Elapsed time: "+clockFormat(r.duration), "Mean speed (including rests; actual elapsed time): "+r.mean.toFixed(2)+" m/s"];
+ if(r.early)lines.push("Reason for early termination: "+input.reason.trim(),"Not extrapolated to six minutes.");
+ if(input.rests!=="")lines.push("Rest stops: "+r.rests);
+ if(input.restTime!=="")lines.push("Total rest time: "+r.restTime+" s");
+ if(val("aid"))lines.push("Walking aid: "+val("aid"));
+ if(val("oxygen"))lines.push("Oxygen: "+val("oxygen"));
+ if(val("flow"))lines.push("Oxygen setting: "+val("flow"));
+ const measures=[["HR (bpm)","hr-pre","hr-post"],["SpO₂ (%)","spo-pre","spo-post"],["Borg dyspnoea","dysp-pre","dysp-post"],["Borg leg fatigue","fatigue-pre","fatigue-post"]];
+ for(const [label,a,b] of measures)if(val(a)||val(b))lines.push(label+" (before → end): "+(val(a)||"—")+" → "+(val(b)||"—"));
+ if(val("sys-pre")||val("dia-pre")||val("sys-post")||val("dia-post"))lines.push("BP (mmHg; before → end): "+pair("sys-pre","dia-pre")+" → "+pair("sys-post","dia-post"));
+ if(val("nadir"))lines.push("Lowest SpO₂: "+val("nadir")+"%");
+ if(r.percent!==null)lines.push("Predicted 6MWD: "+input.predicted+" m ("+input.reference.trim()+")","Percent predicted: "+r.percent.toFixed(1)+"%");
+ return lines.join("\n");
+}
+function render(){
+ const input=read(),r=calculateWalk(input),running=timerState==="running";
+ $("short-course").hidden=!(r.correctLength&&r.length<30);
+ $("elapsed-field").hidden=!r.early;$("reason-field").hidden=!r.early;
+ const complete=r.valid&&vitalsOk()&&!running;
+ let distanceError="";
+ if(!r.correctLength)distanceError="Enter a positive course length.";
+ else if(input.count!==""&&!r.correctCount)distanceError="Completed lengths must be a whole non-negative number.";
+ else if(input.partial!==""&&!r.correctPartial)distanceError="Final partial distance must be 0 or greater, and shorter than one full length.";
+ else if(r.early&&input.elapsed!==""&&r.duration===null)distanceError="Early termination time must be 1–359 seconds.";
+ else if(r.early&&r.needsReason)distanceError="Record the reason for early termination.";
+ else if(r.restError)distanceError="Check rest count and rest time (whole non-negative values; rest time cannot exceed test time).";
+ else if(r.correctLength&&r.correctCount&&r.correctPartial&&r.distance===null)distanceError="Distance exceeds valid numerical limits.";
+ error("distance-error",distanceError);
+ error("vitals-error",vitalsOk()?"":"Check entered physiological values for format and allowed range.");
+ error("reference-error",r.predictionError?"Enter both a positive predicted distance and the reference equation or source.":"");
+ setText("course-result",r.correctLength?fmt(r.length)+" m":"—");
+ setText("lengths-result",r.correctLength&&r.correctCount?fmt(r.length*r.count)+" m":"—");
+ setText("partial-result",r.correctPartial?fmt(r.partial)+" m":"—");
+ const liveDistance=running&&r.correctLength&&r.correctCount&&input.partial===""?Math.round(r.length*r.count):null;setText("total",r.roundedDistance===null?(liveDistance===null?"—":String(liveDistance)):String(r.roundedDistance));
+ setText("distance-label",running?"Live distance (not final)":r.distance===null?"Enter test distance":r.early?"Distance at termination":r.duration===360?"Six-minute walk distance (6MWD)":"Calculated distance (outcome not recorded)");
+ setText("time-result",r.duration===null?running?clockFormat(elapsedNow)+" elapsed":"—":clockFormat(r.duration));
+ setText("speed-result",r.mean===null?"—":r.mean.toFixed(2)+" m/s");
+ setText("rest-result",(r.rests===null?"—":r.rests)+" / "+(r.restTime===null?"—":r.restTime+" s"));
+ setText("predicted-result",r.percent===null?"—":r.percent.toFixed(1)+"%");
+ let status,cls="highlight pending";
+ if(running)status="Test in progress";
+ else if(complete){status=r.early?"Terminated early — not a full 6MWD":"Completed 6-minute test";cls="highlight"+(r.early?" early":"");}
+ else if(input.completion)status="Complete or correct assessment fields";
+ else status="Awaiting test outcome";
+ $("result-status").className=cls;setText("result-status",status);
+ $("copy").disabled=!complete;$("print").disabled=!complete;
+ $("start").disabled=running||!r.correctLength;
+ $("length").readOnly=running;$("completion").disabled=running;$("rests").readOnly=running;$("rest-time").readOnly=running;
+ $("rest").disabled=!running;$("stop").disabled=!running;
+ $("minus").disabled=!r.correctCount||r.count===0;
+ $("plus").disabled=!r.correctLength||(input.count!==""&&!r.correctCount);
+ lastResult=complete?summary(input,r):"";
+ $("print-text").textContent=lastResult||"No completed result.";
+ $("message").textContent=complete?"Ready to copy or print the result.":"Enter valid distance and test outcome to enable copy and print.";
+ $("clip-box").hidden=true;$("clip-text").value="";
+}
+function elapsedActual(){return Math.min(360,Math.max(0,(performance.now()-timerStart)/1000));}
+function updateRest(e){const runningRest=restStarted===null?0:Math.max(0,e-restStarted);$("rests").value=String(restCount);$("rest-time").value=String(Math.min(Math.round(e),Math.round(restSeconds+runningRest)));}
+function updateTimer(){
+ if(timerState!=="running")return;
+ const e=elapsedActual();elapsedNow=Math.floor(e);
+ if(e>=360){finishTimer(true);return;}
+ setText("clock",clockFormat(Math.ceil(360-e)));$("timer-fill").style.width=(e/360*100)+"%";
+ setText("clock-status",restStarted===null?"Walking · "+clockFormat(elapsedNow)+" elapsed":"Resting · test timer continues");
+ updateRest(e);
+ setText("rest-info","Rest stops: "+restCount+" · Total rest time: "+$("rest-time").value+" s");
+ render();
+}
+function startTimer(){
+ if(timerState==="running"||!calculateWalk(read()).correctLength)return;
+ if(($("count").value!==""||$("partial").value!==""||$("completion").value!==""||["hr-post","spo-post","sys-post","dia-post","dysp-post","fatigue-post","nadir"].some(id=>val(id)))&&!confirm("Start a new timed test? Previous distance, outcome, rests and end-test readings will be cleared. Verify your baseline readings before starting."))return;
+ clearInterval(timerInterval);timerState="running";timerStart=performance.now();elapsedNow=0;restStarted=null;restSeconds=0;restCount=0;
+ ["hr-post","spo-post","sys-post","dia-post","dysp-post","fatigue-post","nadir"].forEach(id=>{$(id).value="";});$("count").value="0";$("partial").value="";$("completion").value="";$("elapsed").value="";$("reason").value="";$("rests").value="0";$("rest-time").value="0";
+ setText("timer-state","Running");$("timer-state").classList.add("filled");setText("rest","Mark rest");updateTimer();timerInterval=setInterval(updateTimer,250);
+}
+function toggleRest(){
+ if(timerState!=="running")return;
+ const e=elapsedActual();if(e>=360){finishTimer(true);return;}
+ if(restStarted===null){restStarted=e;restCount++;setText("rest","Resume walking");}
+ else{restSeconds+=e-restStarted;restStarted=null;setText("rest","Mark rest");}
+ updateTimer();
+}
+function finishTimer(completed){
+ if(timerState!=="running")return;
+ const e=elapsedActual();completed=completed||e>=360;
+ const end=completed?360:Math.max(1,Math.min(359,Math.round(e)));
+ if(restStarted!==null){restSeconds+=Math.max(0,(completed?360:e)-restStarted);restStarted=null;}
+ clearInterval(timerInterval);timerInterval=null;timerState=completed?"complete":"early";elapsedNow=end;updateRest(end);
+ $("completion").value=completed?"complete":"early";$("elapsed").value=completed?"":String(end);
+ setText("clock",clockFormat(360-end));setText("clock-status",completed?"Six minutes elapsed · record final partial distance (enter 0 if none)":"Ended after "+clockFormat(end));
+ setText("timer-state",completed?"Complete":"Ended early");setText("rest","Mark rest");$("timer-fill").style.width=(end/360*100)+"%";
+ setText("rest-info","Rest stops: "+restCount+" · Total rest time: "+$("rest-time").value+" s");render();
+}
+function reset(){
+ if((timerState!=="ready"||Array.from(form.querySelectorAll("input,select")).some(el=>el.id!=="length"&&el.value!==""))&&!confirm("Clear the entire walk test assessment?"))return;
+ clearInterval(timerInterval);timerInterval=null;timerState="ready";timerStart=0;elapsedNow=0;restStarted=null;restSeconds=0;restCount=0;form.reset();
+ setText("clock","06:00");setText("timer-state","Ready");$("timer-state").classList.remove("filled");$("timer-fill").style.width="0%";setText("rest","Mark rest");setText("clock-status","Visual countdown · independent stopwatch recommended");setText("rest-info","Rest periods count toward the six minutes — the timer never pauses.");render();
+}
+$("plus").addEventListener("click",()=>{const n=numberValue($("count").value);if(n===null&&$("count").value==="")$("count").value="1";else if(integer(n)&&n<Number.MAX_SAFE_INTEGER)$("count").value=String(n+1);render();});
+$("minus").addEventListener("click",()=>{const n=numberValue($("count").value);if(integer(n)&&n>0)$("count").value=String(n-1);render();});
+$("start").addEventListener("click",startTimer);$("rest").addEventListener("click",toggleRest);$("stop").addEventListener("click",()=>finishTimer(false));$("reset").addEventListener("click",reset);
+form.addEventListener("input",render);form.addEventListener("change",render);form.addEventListener("submit",e=>e.preventDefault());
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)updateTimer();});
+$("copy").addEventListener("click",async()=>{if(!lastResult)return;try{if(!navigator.clipboard?.writeText)throw new Error();await navigator.clipboard.writeText(lastResult);$("message").textContent="Result copied to clipboard.";}catch{$("clip-box").hidden=false;$("clip-text").value=lastResult;$("clip-text").focus();$("clip-text").select();let copied=false;try{copied=document.execCommand("copy");}catch{}if(copied)$("clip-box").hidden=true;$("message").textContent=copied?"Result copied to clipboard.":"Clipboard unavailable. Copy the selected text below.";}});
+$("print").addEventListener("click",()=>{if(lastResult)window.print();});
+window.addEventListener("pageshow",event=>{if(event.persisted){clearInterval(timerInterval);timerInterval=null;timerState="ready";timerStart=0;elapsedNow=0;restStarted=null;restSeconds=0;restCount=0;form.reset();setText("clock","06:00");setText("timer-state","Ready");$("timer-state").classList.remove("filled");$("timer-fill").style.width="0%";setText("rest","Mark rest");setText("clock-status","Visual countdown · independent stopwatch recommended");setText("rest-info","Rest periods count toward the six minutes — the timer never pauses.");render();}});
+render();
+</script>
+</body>
+</html>
