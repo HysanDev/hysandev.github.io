@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Knee Society Score | Physiotherapy</title>
+<style>
+:root{color-scheme:light;--navy:#18364c;--ink:#203646;--muted:#617781;--teal:#087e81;--accent:#dceeed;--line:#dce6e8;--bg:#f4f7f8;--white:#fff;--good:#116b54;--goodbg:#e7f5ed;--fair:#895411;--fairbg:#fff3dc;--poor:#a13b47;--poorbg:#fdecef;--radius:14px;--shadow:0 4px 18px rgba(28,56,69,.055)}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-size:15px;line-height:1.48}
+button,input,select{font:inherit} button{cursor:pointer} button:disabled{cursor:not-allowed}
+a{color:inherit} [hidden]{display:none!important}
+.top{background:var(--navy);color:white;padding:20px 24px 22px}
+.top-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:15px;min-width:0}
+.mark{width:45px;height:45px;display:grid;place-items:center;background:#345268;border:1px solid #557180;border-radius:12px;flex:none}
+.mark:before{content:"+";font-weight:400;font-size:34px;line-height:1;color:#c8f0ec}
+h1{font-size:clamp(21px,3vw,26px);font-weight:700;letter-spacing:-.025em;line-height:1.15;margin:0}
+.top p{margin:5px 0 0;font-size:13px;color:#d4e5eb}
+.protocol{white-space:nowrap;font-size:12px;color:#d4e5eb;border:1px solid #557180;border-radius:8px;padding:7px 10px;text-align:center}
+main{margin:0 auto;max-width:1200px;padding:26px 24px 36px}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,1fr);gap:22px;align-items:start}
+.assessment{min-width:0}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin:0 0 16px}
+h2{margin:0;color:var(--navy);font-size:20px;letter-spacing:-.02em}
+.section-head p{color:var(--muted);font-size:13px;margin:4px 0 0}
+.clear{padding:8px 13px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--navy);font-weight:650;font-size:13px;white-space:nowrap}
+.clear:hover{border-color:#91aab0;background:#f8fbfb}
+.cards{display:grid;gap:12px}
+.card{min-width:0;margin:0;border:1px solid var(--line);background:white;border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+fieldset{min-width:0}
+.card-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+h3,.card-title legend{font-size:15px;margin:0;font-weight:700;letter-spacing:-.012em;color:var(--navy)}
+.point{font-size:12px;white-space:nowrap;padding:3px 8px;border-radius:6px;background:#eff4f5;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.point.filled{background:var(--accent);color:#09666a}
+.sub-label{display:block;color:var(--muted);font-size:12px;font-weight:650;margin-bottom:7px}
+.choices{display:flex;gap:7px;flex-wrap:wrap}
+.choice{flex:1;position:relative;min-width:0}
+.choice input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.choice span{display:flex;align-items:center;justify-content:center;min-height:44px;height:100%;padding:8px 7px;text-align:center;border:1px solid #c9d8dc;border-radius:8px;color:var(--ink);font-weight:650;font-size:13px;background:white;transition:background .15s,border-color .15s}
+.choice input:checked+span{background:#e4f2f1;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);color:#08696d}
+.choice input:focus-visible+span,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #63c2c0;outline-offset:3px}
+.choice span:hover{border-color:#7aa6a9;background:#f2f7f7}
+.behaviour{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.field-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.input-wrap{position:relative;flex:1;min-width:132px}
+.input-wrap input{width:100%;padding:10px 42px 10px 13px;height:45px}
+input[type=number],select{border:1px solid #c9d8dc;background:white;border-radius:8px;color:var(--ink);outline:none}
+input[type=number]:invalid:not(:placeholder-shown){border-color:var(--poor)}
+.unit{position:absolute;right:12px;top:12px;color:var(--muted);pointer-events:none;font-size:13px}
+.hint{font-size:12px;color:var(--muted);margin:8px 0 0}
+.error{font-size:12px;color:var(--poor);font-weight:600;margin:6px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stability-item{min-width:0}
+.stability-item+.stability-item{border-left:1px solid var(--line);padding-left:14px}
+.small-head{display:flex;justify-content:space-between;align-items:center;gap:5px;font-size:13px;font-weight:700;margin:0 0 3px}
+.detail{font-size:12px;color:var(--muted);margin-bottom:9px;line-height:1.3}
+select{width:100%;min-height:45px;padding:10px 35px 10px 12px;text-overflow:ellipsis;cursor:pointer}
+select:invalid{color:var(--muted)}
+.result{position:sticky;top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;min-width:0}
+.result-main{padding:20px 20px 17px;border-bottom:1px solid var(--line)}
+.result-main h2{font-size:17px}
+.progress-text{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;font-weight:600;margin-top:12px}
+.progress-bar{height:6px;background:#e6edee;border-radius:6px;overflow:hidden;margin-top:7px}
+.progress-bar>div{height:100%;width:0;background:var(--teal);transition:width .2s}
+.score{display:flex;justify-content:center;align-items:baseline;margin:19px 0 6px;gap:5px;color:var(--navy);font-variant-numeric:tabular-nums}
+.score strong{font-size:clamp(48px,6vw,58px);letter-spacing:-.06em;line-height:1.1}
+.score span{font-size:20px;font-weight:550;color:var(--muted)}
+.status{text-align:center;font-size:13px;font-weight:600;color:var(--muted);min-height:20px}
+.pathway{margin-top:16px;border-radius:10px;background:#f0f4f5;border:1px solid #e1e9ea;padding:13px 15px;color:var(--muted)}
+.pathway.good{background:var(--goodbg);border-color:#cce8d8;color:var(--good)}
+.pathway.fair{background:var(--fairbg);border-color:#f5e3c0;color:var(--fair)}
+.pathway.poor{background:var(--poorbg);border-color:#f3d3d9;color:var(--poor)}
+.path-label{font-size:11px;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+.path-main{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-top:3px}
+.path-main strong{font-size:19px;color:inherit}.sessions{font-weight:700;font-size:14px}
+.breakdown{padding:16px 20px 10px}
+.breakdown h3{margin-bottom:7px}
+.line-item{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid #edf1f2;padding:7px 0;font-size:13px}
+.line-item:last-child{border-bottom:0}
+.value{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-weight:600}
+.value.done{color:var(--ink);font-weight:700}
+.actions{display:flex;gap:8px;padding:7px 20px 0}
+.btn{min-height:42px;flex:1;border:1px solid var(--teal);border-radius:8px;background:var(--teal);color:white;font-size:13px;font-weight:700;text-align:center;padding:8px 10px}
+.btn.secondary{border-color:#b8c9cd;background:white;color:var(--navy)}
+.btn:not(:disabled):hover{filter:brightness(.95)}
+.btn:disabled{opacity:.43}
+.notice{margin:8px 20px 16px;font-size:12px;color:var(--muted);min-height:18px}
+.floor-note{font-size:12px;color:var(--muted);margin:8px 0 0;text-align:center}
+.footer{max-width:1200px;margin:18px 0 0;color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.footer details{max-width:750px}.footer summary{cursor:pointer;font-weight:650;color:var(--navy)}.footer p{margin:6px 0}
+.clip-box{margin:0 20px 15px;padding:8px 0}.clip-box textarea{display:block;width:100%;border:1px solid var(--line);padding:9px;border-radius:8px;min-height:180px;resize:vertical;font:12px/1.4 monospace;color:var(--ink)}
+.no-js{padding:12px 24px;background:#fdecef;color:var(--poor);font-weight:700}
+.printout{display:none}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:18px}.result{position:static}.top{padding:18px 17px}main{padding:20px 16px 28px}.top-inner{gap:10px}.protocol{display:none}.result-main{padding-top:18px}}
+@media(max-width:490px){.top p{font-size:12px}.mark{width:40px;height:40px}.brand{gap:10px}.card{padding:14px 13px}.choice span{font-size:12px;padding:8px 4px}.split{grid-template-columns:1fr;gap:12px}.stability-item+.stability-item{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:12px}.section-head p{max-width:230px}.clear{padding:7px 9px}.card-title{gap:7px}.field-row{gap:7px}.choices{gap:5px}}
+@media print{body{background:white;color:#000;font-family:Arial,sans-serif}.top,main,.no-js{display:none!important}.printout{display:block!important;margin:22mm 18mm}.printout h1{font-size:22px;color:black;margin-bottom:8px}.printout .print-meta{font-size:12px;color:#333;margin:0 0 19px}.printout pre{font-family:Arial,sans-serif;white-space:pre-wrap;font-size:14px;line-height:1.65}.printout .print-note{font-size:11px;color:#333;border-top:1px solid #aaa;padding-top:12px}}
+</style>
+</head>
+<body>
+<noscript><div class="no-js">JavaScript is required to calculate the score. Enable JavaScript to use this tool.</div></noscript>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand"><div class="mark" aria-hidden="true"></div><div><h1>Knee Society Score</h1><p>Physiotherapy assessment &amp; session stratification</p></div></div>
+    <div class="protocol">DTRC KSS · 2025-09-30</div>
+  </div>
+</header>
+<main>
+<div class="layout">
+  <section class="assessment" aria-labelledby="assessment-title">
+    <div class="section-head"><div><h2 id="assessment-title">Assessment</h2><p>Complete all fields to calculate the patient pathway.</p></div><button class="clear" type="button" id="reset">Reset</button></div>
+    <form id="assessment-form" class="cards" autocomplete="off" novalidate>
+      <section class="card" aria-labelledby="pain-title">
+        <div class="card-title"><h3 id="pain-title">Pain (VAS)</h3><span class="point" id="pts-pain">— / 50</span></div>
+        <div class="sub-label" id="vas-label">VAS range</div>
+        <div id="vas-options" class="choices" role="group" aria-labelledby="vas-label"></div>
+        <div class="behaviour" id="behaviour-row" hidden>
+          <div class="sub-label" id="behaviour-label">Pain behaviour</div>
+          <div id="behaviour-options" class="choices" role="group" aria-labelledby="behaviour-label"></div>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="prom-title">
+        <div class="card-title"><h3 id="prom-title"><label for="prom">Passive knee flexion ROM</label></h3><span class="point" id="pts-prom">— / 25</span></div>
+        <div class="field-row"><div class="input-wrap"><input id="prom" name="prom" aria-describedby="prom-hint prom-error" type="number" min="0" max="180" step="1" inputmode="numeric" placeholder="Enter knee flexion" autocomplete="off"><span class="unit">°</span></div></div>
+        <p id="prom-hint" class="hint">Score = PROM ÷ 5, capped at 25 (≥125°).</p>
+        <p id="prom-error" class="error" hidden>Please enter a whole number between 0° and 180°.</p>
+      </section>
+      <section class="card" aria-labelledby="stability-title">
+        <div class="card-title"><h3 id="stability-title">Stability</h3><span class="point" id="pts-stability">— / 25</span></div>
+        <div class="split">
+          <div class="stability-item">
+            <div class="small-head" id="ap-label">Anteroposterior <span class="point" id="pts-ap">— / 10</span></div>
+            <div class="detail">At 90° knee flexion · Laxity</div>
+            <div class="choices" id="ap-options" role="group" aria-labelledby="ap-label"></div>
+          </div>
+          <div class="stability-item">
+            <div class="small-head" id="ml-label">Mediolateral <span class="point" id="pts-ml">— / 15</span></div>
+            <div class="detail">Full knee extension · Laxity</div>
+            <div class="choices" id="ml-options" role="group" aria-labelledby="ml-label"></div>
+          </div>
+        </div>
+      </section>
+      <div class="split">
+        <section class="card" aria-labelledby="fc-title">
+          <div class="card-title"><h3 id="fc-title"><label for="contracture">Flexion contracture</label></h3><span class="point" id="pts-contracture">—</span></div>
+          <select id="contracture" required></select>
+        </section>
+        <section class="card" aria-labelledby="lag-title">
+          <div class="card-title"><h3 id="lag-title"><label for="lag">Extension lag</label></h3><span class="point" id="pts-lag">—</span></div>
+          <select id="lag" required></select>
+        </section>
+      </div>
+      <section class="card" aria-labelledby="align-title">
+        <div class="card-title"><h3 id="align-title"><label for="alignment">Alignment</label></h3><span class="point" id="pts-alignment">—</span></div>
+        <div class="sub-label">Anatomical femur–tibia angle in standing, relative to neutral</div>
+        <select id="alignment" required></select>
+      </section>
+    </form>
+  </section>
+  <aside class="result" aria-labelledby="result-title">
+    <div class="result-main">
+      <h2 id="result-title">KSS result</h2>
+      <div class="progress-text"><span>Assessment progress</span><span id="progress-text">0 / 7</span></div>
+      <div role="progressbar" class="progress-bar" id="progress-bar" aria-label="Completed assessment components" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><div id="progress-fill"></div></div>
+      <div aria-live="polite" aria-atomic="true">
+        <div class="score"><strong id="total">—</strong><span>/ 100</span></div>
+        <div class="status" id="subgroup">Awaiting assessment</div>
+        <div class="pathway" id="pathway">
+          <div class="path-label">Recommended pathway</div>
+          <div class="path-main"><strong id="path-name">—</strong><span class="sessions" id="sessions">— sessions</span></div>
+        </div>
+        <p class="floor-note" id="floor-note" hidden></p>
+      </div>
+    </div>
+    <section class="breakdown" aria-label="Score breakdown">
+      <h3>Score breakdown</h3>
+      <div class="line-item"><span>Pain</span><span id="break-pain" class="value">— / 50</span></div>
+      <div class="line-item"><span>Knee flexion PROM</span><span id="break-prom" class="value">— / 25</span></div>
+      <div class="line-item"><span>AP stability</span><span id="break-ap" class="value">— / 10</span></div>
+      <div class="line-item"><span>ML stability</span><span id="break-ml" class="value">— / 15</span></div>
+      <div class="line-item"><span>Flexion contracture</span><span id="break-contracture" class="value">—</span></div>
+      <div class="line-item"><span>Extension lag</span><span id="break-lag" class="value">—</span></div>
+      <div class="line-item"><span>Alignment</span><span id="break-alignment" class="value">—</span></div>
+    </section>
+    <div class="actions"><button id="copy" class="btn" type="button" disabled>Copy result</button><button id="print" class="btn secondary" type="button" disabled>Print result</button></div>
+    <p class="notice" id="message" role="status">Complete assessment to enable copy and print.</p>
+    <div class="clip-box" id="clip-box" hidden><label class="sub-label" for="clip-text">Select and copy the result manually</label><textarea id="clip-text" readonly></textarea></div>
+  </aside>
+</div>
+<footer class="footer">
+  <span>Departmental form: DTRC_KSS_20250930 · Calculator v1.0 · No patient identifiers or stored assessments.</span>
+  <details><summary>Scoring rules and clinical use</summary><p>This calculator implements the supplied departmental adaptation, not a general replacement for an official Knee Society Score instrument. The total is calculated without rounding; negative totals are set to zero. Scores ≥77 are Excellent / Good; scores ≥65 and &lt;77 are Fair; scores &lt;65 are Poor. Confirm implementation and pathway with the department before clinical deployment; clinical judgement remains necessary. A public GitHub Pages deployment is not access-restricted.</p><p>Reference: DTRC_KSS_20250930 (source form); Insall et al., Clin Orthop Relat Res. 1989;248:13–4; Miralles-Muñoz et al., Knee Surg Sports Traumatol Arthrosc. 2022;30:1266–1272, as cited by the form.</p></details>
+</footer>
+</main>
+<section class="printout" aria-hidden="true">
+  <h1>Knee Society Score — Physiotherapy</h1>
+  <p class="print-meta">Departmental protocol: DTRC_KSS_20250930 · Calculator v1.0</p>
+  <pre id="print-text">No complete assessment.</pre>
+  <p class="print-note">Departmental pathway estimate; confirm suitability using clinical judgement. No patient identifiers included.</p>
+</section>
+<script id="scoring-engine">
+"use strict";
+const KSS = (() => {
+  const make = (records) => Object.freeze(records.map(([value,label,score]) => Object.freeze({value,label,score})));
+  const tables = Object.freeze({
+    vas: make([["none","0 · No pain",50],["mild","1–4 · Mild",null],["moderate","5–7 · Moderate",null],["severe","8–10 · Severe",0]]),
+    mild: make([["occasional","Occasional",45],["stairs","Stairs",40],["walking","Walking and stairs",30]]),
+    moderate: make([["occasional","Occasional",20],["continual","Continual",10]]),
+    ap: make([["no","No laxity",10],["yes","Laxity",0]]),
+    ml: make([["no","No laxity",15],["yes","Laxity",0]]),
+    contracture: make([["lt5","<5°",0],["5to10","5–10°",-2],["11to15","11–15°",-5],["16to20","16–20°",-10],["gt20",">20°",-15]]),
+    lag: make([["nil","Nil",0],["lt10","<10°",-5],["10to20","10–20°",-10],["gt20",">20°",-15]]),
+    alignment: make([["5to10","5–10° valgus",0],["4","4° valgus",-3],["3","3° valgus",-6],["2","2° valgus",-9],["1","1° valgus",-12],["0","0° (Neutral)",-15],["11","11° valgus",-3],["12","12° valgus",-6],["13","13° valgus",-9],["14","14° valgus",-12],["15","15° valgus",-15],["outside","Any varus deformity or valgus >15°",-20]])
+  });
+  const keys = Object.freeze(["pain","prom","ap","ml","contracture","lag","alignment"]);
+  const max = Object.freeze({pain:50,prom:25,ap:10,ml:15});
+  const find = (table,value) => tables[table]?.find(x=>x.value===value);
+  const score = (table,value) => find(table,value)?.score ?? null;
+  const validProm = value => {
+    if(typeof value!=="number" && typeof value!=="string") return false;
+    if(typeof value==="string" && value.trim()==="") return false;
+    const n=Number(value);return Number.isInteger(n)&&n>=0&&n<=180;
+  };
+  const getPain = (vas,behaviour) => {
+    if(vas==="mild"||vas==="moderate") return score(vas,behaviour);
+    return score("vas",vas);
+  };
+  const classify = total => {
+    if(!Number.isFinite(total)||total<0||total>100) return null;
+    if(total>=77) return {subgroup:"Excellent / Good",pathway:"Basic",sessions:"2–3",tone:"good"};
+    if(total>=65) return {subgroup:"Fair",pathway:"Advanced",sessions:"5–6",tone:"fair"};
+    return {subgroup:"Poor",pathway:"Advanced",sessions:"5–6",tone:"poor"};
+  };
+  const calculate = input => {
+    const points = {
+      pain:getPain(input.vas,input.behaviour),
+      prom:validProm(input.prom)? Math.min(Number(input.prom),125)/5:null,
+      ap:score("ap",input.ap),
+      ml:score("ml",input.ml),
+      contracture:score("contracture",input.contracture),
+      lag:score("lag",input.lag),
+      alignment:score("alignment",input.alignment)
+    };
+    const completed=keys.filter(key=>points[key]!==null).length;
+    if(completed!==keys.length) return {points,completed,complete:false,raw:null,total:null,classification:null};
+    // Integer fifths preserve the exact 0.2-point PROM scoring increments.
+    const raw=keys.reduce((sum,key)=>sum+Math.round(points[key]*5),0)/5;
+    const total=Math.max(0,raw);
+    return {points,completed,complete:true,raw,total,classification:classify(total)};
+  };
+  const format = n => Number.isInteger(n)?String(n):n.toFixed(1);
+  const summary = (input,result) => {
+    if(!result.complete) return "";
+    const p=result.points,c=result.classification;
+    const label=(table,value)=>find(table,value)?.label??"";
+    const painBehaviour=input.vas==="mild"||input.vas==="moderate"?" — "+label(input.vas,input.behaviour):"";
+    let text=[
+      "Knee Society Score (DTRC_KSS_20250930)",
+      "",
+      "Pain: "+label("vas",input.vas)+painBehaviour+" ("+format(p.pain)+"/50)",
+      "Knee flexion PROM: "+Number(input.prom)+"° ("+format(p.prom)+"/25)",
+      "AP stability: "+label("ap",input.ap)+" ("+format(p.ap)+"/10)",
+      "ML stability: "+label("ml",input.ml)+" ("+format(p.ml)+"/15)",
+      "Flexion contracture: "+label("contracture",input.contracture)+" ("+format(p.contracture)+")",
+      "Extension lag: "+label("lag",input.lag)+" ("+format(p.lag)+")",
+      "Alignment: "+label("alignment",input.alignment)+" ("+format(p.alignment)+")",
+      "",
+      "Total KSS: "+format(result.total)+"/100",
+      "Subgroup: "+c.subgroup,
+      "Stratification: "+c.pathway+" ("+c.sessions+" sessions)"
+    ].join("\n");
+    if(result.raw<0) text+="\nRaw total: "+format(result.raw)+"; minimum score 0 applied.";
+    return text;
+  };
+  return Object.freeze({tables,keys,max,validProm,calculate,classify,format,summary});
+})();
+</script>
+<script id="interface">
+"use strict";
+const $=id=>document.getElementById(id);
+const form=$("assessment-form");
+function addRadios(container,name,table){
+  container.replaceChildren();
+  KSS.tables[table].forEach(option=>{
+    const label=document.createElement("label");label.className="choice";
+    const input=document.createElement("input");input.type="radio";input.name=name;input.value=option.value;
+    const text=document.createElement("span");text.textContent=option.label;
+    label.append(input,text);container.append(label);
+  });
+}
+function addOptions(select,table,placeholder){
+  select.replaceChildren(new Option(placeholder,"",true,true));
+  KSS.tables[table].forEach(option=>select.add(new Option(option.label,option.value)));
+}
+const selected=name=>form.querySelector('input[name="'+name+'"]:checked')?.value??"";
+let behaviourType="";
+function syncPain(){
+  const vas=selected("vas");
+  const next=vas==="mild"||vas==="moderate"?vas:"";
+  if(next!==behaviourType){
+    $("behaviour-options").replaceChildren();
+    if(next) addRadios($("behaviour-options"),"behaviour",next);
+    behaviourType=next;
+  }
+  $("behaviour-row").hidden=!next;
+}
+function inputs(){
+  return {vas:selected("vas"),behaviour:selected("behaviour"),prom:$("prom").value,ap:selected("ap"),ml:selected("ml"),contracture:$("contracture").value,lag:$("lag").value,alignment:$("alignment").value};
+}
+function scoreText(value,max){
+  return (value===null?"—":KSS.format(value))+(max!==undefined?" / "+max: "");
+}
+let activeInput,activeResult;
+function render(){
+  syncPain();
+  activeInput=inputs();activeResult=KSS.calculate(activeInput);
+  const {points,completed,complete,classification,total,raw}=activeResult;
+  for(const key of KSS.keys) {
+    const component=$("pts-"+key),line=$("break-"+key);
+    const txt=scoreText(points[key],KSS.max[key]);
+    component.textContent=txt;component.classList.toggle("filled",points[key]!==null);
+    line.textContent=txt;line.classList.toggle("done",points[key]!==null);
+  }
+  const stability=points.ap===null||points.ml===null?null:points.ap+points.ml;
+  $("pts-stability").textContent=scoreText(stability,25);
+  $("pts-stability").classList.toggle("filled",stability!==null);
+  $("progress-text").textContent=completed+" / 7";
+  $("progress-fill").style.width=completed/7*100+"%";
+  $("progress-bar").setAttribute("aria-valuenow",String(completed));
+  $("total").textContent=complete?KSS.format(total):"—";
+  $("subgroup").textContent=complete?classification.subgroup:"Awaiting assessment";
+  $("path-name").textContent=complete?classification.pathway:"—";
+  $("sessions").textContent=complete?classification.sessions+" sessions":"— sessions";
+  $("pathway").className="pathway"+(complete?" "+classification.tone:"");
+  $("floor-note").hidden=!complete||raw>=0;
+  $("floor-note").textContent=complete&&raw<0?"Raw total "+KSS.format(raw)+"; minimum score of 0 applied.":"";
+  $("copy").disabled=!complete;
+  $("print").disabled=!complete;
+  $("message").textContent=complete?"Ready to copy or print the result.":"Complete assessment to enable copy and print.";
+  $("print-text").textContent=complete?KSS.summary(activeInput,activeResult):"No complete assessment.";
+  $("clip-box").hidden=true;
+  $("clip-text").value="";
+  const field=$("prom"),invalid=field.validity.badInput||(field.value!==""&&!KSS.validProm(field.value));
+  $("prom-error").hidden=!invalid;
+  field.setAttribute("aria-invalid",String(invalid));
+}
+addRadios($("vas-options"),"vas","vas");
+addRadios($("ap-options"),"ap","ap");
+addRadios($("ml-options"),"ml","ml");
+addOptions($("contracture"),"contracture","Select contracture range");
+addOptions($("lag"),"lag","Select extension lag");
+addOptions($("alignment"),"alignment","Select alignment");
+form.addEventListener("change",render);
+form.addEventListener("input",render);
+form.addEventListener("submit",event=>event.preventDefault());
+$("reset").addEventListener("click",()=>{
+  if(activeResult.completed>0||$("prom").value!==""||selected("vas")){
+    if(!window.confirm("Clear the current assessment?")) return;
+  }
+  form.reset();
+  behaviourType="";
+  $("behaviour-options").replaceChildren();
+  render();
+  form.querySelector('input[name="vas"]')?.focus();
+});
+$("copy").addEventListener("click",async()=>{
+  if(!activeResult.complete) return;
+  const value=KSS.summary(activeInput,activeResult);
+  try{
+    if(!navigator.clipboard?.writeText) throw new Error("Clipboard not available");
+    await navigator.clipboard.writeText(value);
+    $("message").textContent="Result copied to clipboard.";
+  }catch{
+    $("clip-box").hidden=false;
+    const field=$("clip-text");field.value=value;field.focus();field.select();
+    let copied=false;
+    try{copied=document.execCommand("copy");}catch{}
+    if(copied){$("clip-box").hidden=true;$("message").textContent="Result copied to clipboard.";}
+    else $("message").textContent="Clipboard access unavailable. Copy the selected text below.";
+  }
+});
+$("print").addEventListener("click",()=>{if(activeResult.complete) window.print();});
+window.addEventListener("pageshow",event=>{if(event.persisted){form.reset();behaviourType="";$("behaviour-options").replaceChildren();render();}});
+render();
+</script>
+</body>
+</html>
