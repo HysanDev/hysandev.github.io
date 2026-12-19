@@ -145,13 +145,12 @@ select:invalid{color:var(--muted)}
 <section class="card" aria-labelledby="course-title">
 <div class="card-title"><h3 id="course-title">Course and test conditions</h3></div>
 <div class="section-fields">
-<div class="field"><label for="length">One-way course length (m)</label><input id="length" type="number" min="0.1" step="any" inputmode="decimal" value="30"></div>
+<div class="field"><label for="length">One-way course length (m)</label><input id="length" type="number" min="0.1" step="any" inputmode="decimal" value="15"></div>
 <div class="field"><label for="aid">Walking aid</label><select id="aid"><option value="">Not recorded</option><option>None</option><option>Walking stick / cane</option><option>Crutches</option><option>Walking frame / rollator</option><option>Other</option></select></div>
 <div class="field"><label for="oxygen">Supplemental oxygen</label><select id="oxygen"><option value="">Not recorded</option><option>Room air</option><option>Supplemental oxygen</option></select></div>
 <div class="field"><label for="flow">Oxygen flow / setting (optional)</label><input type="text" id="flow" maxlength="60" placeholder="e.g. 2 L/min, continuous"></div>
 </div>
-<p class="hint">Confirm the actual course length; a flat, straight course of at least 30 m is recommended for standard respiratory 6MWT testing.</p>
-<p class="warning" id="short-course" hidden>Short course: document the course length and keep conditions consistent on repeat testing.</p>
+<p class="hint">Department default: 15 m. The ATS/ERS respiratory protocol recommends ≥30 m; record the actual course length and keep it consistent on repeat testing.</p>
 </section>
 <section class="timer-card" aria-labelledby="timer-title">
 <div class="card-title"><h3 id="timer-title">Test timer <span style="font-weight:400;color:var(--muted);font-size:12px">(optional)</span></h3><span class="point" id="timer-state">Ready</span></div>
@@ -165,7 +164,6 @@ select:invalid{color:var(--muted)}
 <div class="timer-count"><label for="count" class="count-label">Completed one-way lengths</label><button class="btn secondary" id="minus" type="button" aria-label="Subtract one completed length">−</button><input type="number" min="0" step="1" inputmode="numeric" id="count" placeholder="0" aria-label="Completed one-way lengths"><button class="btn" id="plus" type="button" aria-label="Add one completed length">+</button></div>
 <div class="section-fields"><div class="field"><label for="partial">Final partial length (m)</label><input id="partial" type="number" min="0" step="any" inputmode="decimal" placeholder="Enter 0 if none"></div><div class="field"><label for="completion">Test outcome</label><select id="completion"><option value="">Select outcome</option><option value="complete">Completed 6 minutes</option><option value="early">Terminated early</option></select></div>
 <div class="field" id="elapsed-field" hidden><label for="elapsed">Time elapsed (seconds)</label><input id="elapsed" type="number" min="1" max="359" step="1" inputmode="numeric" placeholder="1–359"></div>
-<div class="field full" id="reason-field" hidden><label for="reason">Reason for early termination</label><input id="reason" type="text" maxlength="180" placeholder="Clinical reason only — no identifiers"></div>
 <div class="field"><label for="rests">Number of rest stops (optional)</label><input id="rests" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 0"></div>
 <div class="field"><label for="rest-time">Total rest time (seconds, optional)</label><input id="rest-time" type="number" min="0" max="360" step="1" inputmode="numeric" placeholder="e.g. 0"></div></div>
 <p class="hint">Each arrival at the opposite course marker counts as one length; an out-and-back counts as two. Enter the remaining distance separately.</p><p class="error" id="distance-error" hidden></p>
@@ -177,16 +175,10 @@ select:invalid{color:var(--muted)}
 <tr><td>SpO₂ (%)</td><td><input type="number" min="0" max="100" step="1" id="spo-pre" aria-label="Baseline oxygen saturation" inputmode="numeric"></td><td><input type="number" min="0" max="100" step="1" id="spo-post" aria-label="End-test oxygen saturation" inputmode="numeric"></td></tr>
 <tr><td>Blood pressure<br><span class="hint">mmHg · systolic / diastolic</span></td><td><div class="bp"><input type="number" min="1" step="1" id="sys-pre" aria-label="Baseline systolic blood pressure" placeholder="SBP"><input type="number" min="1" step="1" id="dia-pre" aria-label="Baseline diastolic blood pressure" placeholder="DBP"></div></td><td><div class="bp"><input type="number" min="1" step="1" id="sys-post" aria-label="End-test systolic blood pressure" placeholder="SBP"><input type="number" min="1" step="1" id="dia-post" aria-label="End-test diastolic blood pressure" placeholder="DBP"></div></td></tr>
 <tr><td>Borg dyspnoea (0–10)</td><td><input type="number" min="0" max="10" step="0.5" id="dysp-pre" aria-label="Baseline Borg dyspnoea" inputmode="decimal"></td><td><input type="number" min="0" max="10" step="0.5" id="dysp-post" aria-label="End-test Borg dyspnoea" inputmode="decimal"></td></tr>
-<tr><td>Borg leg fatigue (0–10)</td><td><input type="number" min="0" max="10" step="0.5" id="fatigue-pre" aria-label="Baseline Borg leg fatigue" inputmode="decimal"></td><td><input type="number" min="0" max="10" step="0.5" id="fatigue-post" aria-label="End-test Borg leg fatigue" inputmode="decimal"></td></tr>
 </tbody></table>
 <div class="section-fields" style="margin-top:10px"><div class="field"><label for="nadir">Lowest SpO₂ during test (%)</label><input id="nadir" type="number" min="0" max="100" step="1" inputmode="numeric"></div></div>
 <p class="hint">Record readings obtained using approved equipment. This calculator does not monitor vital signs or determine whether testing is safe.</p>
 <p class="error" id="vitals-error" hidden></p>
-</section>
-<section class="card" aria-labelledby="reference-title">
-<div class="card-title"><h3 id="reference-title">Predicted distance <span style="font-weight:400;color:var(--muted);font-size:12px">(optional)</span></h3></div>
-<div class="section-fields"><div class="field"><label for="predicted">Reference-predicted distance (m)</label><input type="number" min="0.1" step="any" id="predicted" inputmode="decimal" placeholder="Enter predicted value"></div><div class="field"><label for="reference">Reference equation / source</label><input type="text" id="reference" maxlength="100" placeholder="e.g. approved local reference"></div></div>
-<p class="hint">Use a validated reference for the relevant population. No default prediction equation is assumed.</p><p class="error" id="reference-error" hidden></p>
 </section>
 </form>
 </section>
@@ -203,7 +195,6 @@ select:invalid{color:var(--muted)}
 <div class="calc-row"><span>Test duration</span><strong id="time-result">—</strong></div>
 <div class="calc-row"><span>Mean speed <span class="hint">(incl. rests)</span></span><strong id="speed-result">—</strong></div>
 <div class="calc-row"><span>Rest stops / time</span><strong id="rest-result">—</strong></div>
-<div class="calc-row"><span>% predicted (if supplied)</span><strong id="predicted-result">—</strong></div>
 <p class="protocol-note" id="result-note">Distance is rounded to the nearest metre; speed uses the unrounded recorded distance. Results are not extrapolated if stopped early.</p>
 </section>
 <div class="actions"><button class="btn" type="button" id="copy" disabled>Copy result</button><button class="btn secondary" type="button" id="print" disabled>Print result</button></div>
@@ -211,7 +202,7 @@ select:invalid{color:var(--muted)}
 <div id="clip-box" class="clip-box" hidden><label for="clip-text" class="sub-label">Copy the selected text manually</label><textarea readonly id="clip-text"></textarea></div>
 </aside>
 </div>
-<footer class="footer"><span>6MWT calculator v1.0 · No patient identifiers or stored assessments.</span>
+<footer class="footer"><span>6MWT calculator v1.1 · No patient identifiers or stored assessments.</span>
 <details><summary>Protocol and references</summary><p>Conduct under your approved clinical protocol, with appropriate screening, supervision, physiological monitoring, standardized encouragement and stopping procedures. This application is only a documentation aid; its visual browser timer is not a safety monitor or a replacement for an independently verified stopwatch. For repeat assessments, maintain consistent course length, walking aid, oxygen and testing conditions.</p><p>Holland AE et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44:1428–1446. <a href="https://doi.org/10.1183/09031936.00150314" target="_blank" rel="noopener noreferrer">doi:10.1183/09031936.00150314</a>. The standard is specifically for chronic respiratory disease; apply your population-specific and departmental procedure.</p></details>
 </footer>
 </main>
@@ -225,25 +216,22 @@ const clockFormat=s=>{s=Math.max(0,Math.round(s));return String(Math.floor(s/60)
 function calculateWalk(input){
  const length=numberValue(input.length),count=numberValue(input.count),partial=numberValue(input.partial);
  const elapsed=numberValue(input.elapsed),rests=numberValue(input.rests),restTime=numberValue(input.restTime);
- const predicted=numberValue(input.predicted);
  const correctLength=length!==null&&length>=0.1,correctCount=integer(count),correctPartial=nonneg(partial)&&correctLength&&partial<length;
  const rawDistance=correctLength&&correctCount&&correctPartial?length*count+partial:null;
  const distance=rawDistance!==null&&Number.isFinite(rawDistance)&&rawDistance<=Number.MAX_SAFE_INTEGER?rawDistance:null;
  const duration=input.completion==="complete"?360:input.completion==="early"&&integer(elapsed)&&elapsed>=1&&elapsed<360?elapsed:null;
- const early=input.completion==="early",needsReason=early&&!String(input.reason??"").trim();
+ const early=input.completion==="early";
  const restError=(input.rests!==""&&input.rests!==undefined&&!integer(rests))||(input.restTime!==""&&input.restTime!==undefined&&(!integer(restTime)||restTime>(duration??360)))||(rests===0&&restTime!==null&&restTime>0);
- const predictionEntered=String(input.predicted??"").trim()!==""||String(input.reference??"").trim()!=="";
- const predictionError=predictionEntered&&(!(predicted>=0.1)||!String(input.reference??"").trim());
- const valid=distance!==null&&duration!==null&&!needsReason&&!restError&&!predictionError;
- return {length,count,partial,correctLength,correctCount,correctPartial,distance,roundedDistance:distance===null?null:Math.round(distance),duration,early,needsReason,restError,predictionError,rests,restTime,valid,mean:distance!==null&&duration!==null?distance/duration:null,percent:distance!==null&&duration===360&&!predictionError&&predicted>=0.1?distance/predicted*100:null};
+ const valid=distance!==null&&duration!==null&&!restError;
+ return {length,count,partial,correctLength,correctCount,correctPartial,distance,roundedDistance:distance===null?null:Math.round(distance),duration,early,restError,rests,restTime,valid,mean:distance!==null&&duration!==null?distance/duration:null};
 }
 </script>
 <script id="interface">
 "use strict";
 const $=id=>document.getElementById(id),form=$("test-form");
-const vitalIds=["hr-pre","hr-post","spo-pre","spo-post","sys-pre","sys-post","dia-pre","dia-post","dysp-pre","dysp-post","fatigue-pre","fatigue-post","nadir"];
+const vitalIds=["hr-pre","hr-post","spo-pre","spo-post","sys-pre","sys-post","dia-pre","dia-post","dysp-pre","dysp-post","nadir"];
 let timerState="ready",timerStart=0,timerInterval=null,elapsedNow=0,restStarted=null,restSeconds=0,restCount=0,lastResult="";
-const read=()=>({length:$("length").value,count:$("count").value,partial:$("partial").value,completion:$("completion").value,elapsed:$("elapsed").value,reason:$("reason").value,rests:$("rests").value,restTime:$("rest-time").value,predicted:$("predicted").value,reference:$("reference").value});
+const read=()=>({length:$("length").value,count:$("count").value,partial:$("partial").value,completion:$("completion").value,elapsed:$("elapsed").value,rests:$("rests").value,restTime:$("rest-time").value});
 const fmt=n=>n===null?"—":Number.isInteger(n)?String(n):String(Number(n.toFixed(3)));
 const setText=(id,text)=>$(id).textContent=text;
 const error=(id,text)=>{$(id).textContent=text;$(id).hidden=!text;};
@@ -255,35 +243,31 @@ const val=id=>$(id).value.trim();
 const pair=(a,b)=>val(a)||val(b)?(val(a)||"—")+"/"+(val(b)||"—"):"—";
 function summary(input,r){
  const lines=["6 Minute Walk Test (6MWT)","", "Outcome: "+(r.early?"Terminated early":"Completed 6 minutes"),"Course length (one-way): "+fmt(r.length)+" m", "Completed one-way lengths: "+r.count, "Final partial distance: "+fmt(r.partial)+" m", (r.early?"Distance at early termination":"Six-minute walk distance (6MWD)")+": "+r.roundedDistance+" m", "Elapsed time: "+clockFormat(r.duration), "Mean speed (including rests; actual elapsed time): "+r.mean.toFixed(2)+" m/s"];
- if(r.early)lines.push("Reason for early termination: "+input.reason.trim(),"Not extrapolated to six minutes.");
+ if(r.early)lines.push("Not extrapolated to six minutes.");
  if(input.rests!=="")lines.push("Rest stops: "+r.rests);
  if(input.restTime!=="")lines.push("Total rest time: "+r.restTime+" s");
  if(val("aid"))lines.push("Walking aid: "+val("aid"));
  if(val("oxygen"))lines.push("Oxygen: "+val("oxygen"));
  if(val("flow"))lines.push("Oxygen setting: "+val("flow"));
- const measures=[["HR (bpm)","hr-pre","hr-post"],["SpO₂ (%)","spo-pre","spo-post"],["Borg dyspnoea","dysp-pre","dysp-post"],["Borg leg fatigue","fatigue-pre","fatigue-post"]];
+ const measures=[["HR (bpm)","hr-pre","hr-post"],["SpO₂ (%)","spo-pre","spo-post"],["Borg dyspnoea","dysp-pre","dysp-post"]];
  for(const [label,a,b] of measures)if(val(a)||val(b))lines.push(label+" (before → end): "+(val(a)||"—")+" → "+(val(b)||"—"));
  if(val("sys-pre")||val("dia-pre")||val("sys-post")||val("dia-post"))lines.push("BP (mmHg; before → end): "+pair("sys-pre","dia-pre")+" → "+pair("sys-post","dia-post"));
  if(val("nadir"))lines.push("Lowest SpO₂: "+val("nadir")+"%");
- if(r.percent!==null)lines.push("Predicted 6MWD: "+input.predicted+" m ("+input.reference.trim()+")","Percent predicted: "+r.percent.toFixed(1)+"%");
  return lines.join("\n");
 }
 function render(){
  const input=read(),r=calculateWalk(input),running=timerState==="running";
- $("short-course").hidden=!(r.correctLength&&r.length<30);
- $("elapsed-field").hidden=!r.early;$("reason-field").hidden=!r.early;
+ $("elapsed-field").hidden=!r.early;
  const complete=r.valid&&vitalsOk()&&!running;
  let distanceError="";
  if(!r.correctLength)distanceError="Enter a positive course length.";
  else if(input.count!==""&&!r.correctCount)distanceError="Completed lengths must be a whole non-negative number.";
  else if(input.partial!==""&&!r.correctPartial)distanceError="Final partial distance must be 0 or greater, and shorter than one full length.";
  else if(r.early&&input.elapsed!==""&&r.duration===null)distanceError="Early termination time must be 1–359 seconds.";
- else if(r.early&&r.needsReason)distanceError="Record the reason for early termination.";
  else if(r.restError)distanceError="Check rest count and rest time (whole non-negative values; rest time cannot exceed test time).";
  else if(r.correctLength&&r.correctCount&&r.correctPartial&&r.distance===null)distanceError="Distance exceeds valid numerical limits.";
  error("distance-error",distanceError);
  error("vitals-error",vitalsOk()?"":"Check entered physiological values for format and allowed range.");
- error("reference-error",r.predictionError?"Enter both a positive predicted distance and the reference equation or source.":"");
  setText("course-result",r.correctLength?fmt(r.length)+" m":"—");
  setText("lengths-result",r.correctLength&&r.correctCount?fmt(r.length*r.count)+" m":"—");
  setText("partial-result",r.correctPartial?fmt(r.partial)+" m":"—");
@@ -292,7 +276,6 @@ function render(){
  setText("time-result",r.duration===null?running?clockFormat(elapsedNow)+" elapsed":"—":clockFormat(r.duration));
  setText("speed-result",r.mean===null?"—":r.mean.toFixed(2)+" m/s");
  setText("rest-result",(r.rests===null?"—":r.rests)+" / "+(r.restTime===null?"—":r.restTime+" s"));
- setText("predicted-result",r.percent===null?"—":r.percent.toFixed(1)+"%");
  let status,cls="highlight pending";
  if(running)status="Test in progress";
  else if(complete){status=r.early?"Terminated early — not a full 6MWD":"Completed 6-minute test";cls="highlight"+(r.early?" early":"");}
@@ -324,9 +307,9 @@ function updateTimer(){
 }
 function startTimer(){
  if(timerState==="running"||!calculateWalk(read()).correctLength)return;
- if(($("count").value!==""||$("partial").value!==""||$("completion").value!==""||["hr-post","spo-post","sys-post","dia-post","dysp-post","fatigue-post","nadir"].some(id=>val(id)))&&!confirm("Start a new timed test? Previous distance, outcome, rests and end-test readings will be cleared. Verify your baseline readings before starting."))return;
+ if(($("count").value!==""||$("partial").value!==""||$("completion").value!==""||["hr-post","spo-post","sys-post","dia-post","dysp-post","nadir"].some(id=>val(id)))&&!confirm("Start a new timed test? Previous distance, outcome, rests and end-test readings will be cleared. Verify your baseline readings before starting."))return;
  clearInterval(timerInterval);timerState="running";timerStart=performance.now();elapsedNow=0;restStarted=null;restSeconds=0;restCount=0;
- ["hr-post","spo-post","sys-post","dia-post","dysp-post","fatigue-post","nadir"].forEach(id=>{$(id).value="";});$("count").value="0";$("partial").value="";$("completion").value="";$("elapsed").value="";$("reason").value="";$("rests").value="0";$("rest-time").value="0";
+ ["hr-post","spo-post","sys-post","dia-post","dysp-post","nadir"].forEach(id=>{$(id).value="";});$("count").value="0";$("partial").value="";$("completion").value="";$("elapsed").value="";$("rests").value="0";$("rest-time").value="0";
  setText("timer-state","Running");$("timer-state").classList.add("filled");setText("rest","Mark rest");updateTimer();timerInterval=setInterval(updateTimer,250);
 }
 function toggleRest(){
